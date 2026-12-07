@@ -1,0 +1,8 @@
+build/
+*.apk
+*.idsig
+*.keystore
+*.jks
+shot*.png
+# Personal usage history imported from the old app: never commit
+assets/usage_history.json
